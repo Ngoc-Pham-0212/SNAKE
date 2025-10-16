@@ -622,8 +622,3 @@ Notes on mapping to requirements (for grading):
 - Algorithms: BubbleSortDescending and LinearSearch implemented.
 - File I/O: Save and Load use try-catch and check File.Exists, create backup .bak when requested.
 
-If you want, I can also:
-- Produce a separate README.md and sample scores.txt file.
-- Export a PDF with flowchart and function descriptions (requires additional input on flowchart design preferences).
-
-*/
